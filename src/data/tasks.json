@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Complete React Project",
+    "description": "Finish the dashboard UI with charts and routing",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-04-25"
+  },
+  {
+    "id": 2,
+    "title": "Study Next.js Data Fetching",
+    "description": "Learn SSR, SSG, ISR with practical examples",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-04-26"
+  },
+  {
+    "id": 3,
+    "title": "Fix API Fetch Error",
+    "description": "Resolve fetch failed issue in products page",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-04-24"
+  },
+  {
+    "id": 4,
+    "title": "Practice JavaScript reduce()",
+    "description": "Solve 10 problems using reduce method",
+    "status": "pending",
+    "priority": "low",
+    "dueDate": "2026-04-27"
+  },
+  {
+    "id": 5,
+    "title": "Optimize Laptop Performance",
+    "description": "Fix CPU 100% usage and clean unnecessary files",
+    "status": "completed",
+    "priority": "medium",
+    "dueDate": "2026-04-23"
+  },
+  {
+    "id": 6,
+    "title": "Create Blog Data API",
+    "description": "Build JSON server with blog data",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-04-28"
+  }
+] 
